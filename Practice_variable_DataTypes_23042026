@@ -1,0 +1,129 @@
+let name ="OM SAI RAM";
+console.log(name);
+let userName = "Mahesh";
+userName = "ANUSHA";
+console.log(userName);
+console.log(typeof(userName))
+let password = "12345";
+password = 123456
+console.log(password);
+let i =1
+i = 20
+console.log(i)
+const j = 2
+console.log(j)
+/*Start with letter/_/$	name, _age
+No spaces	userName
+No special chars	❌ user-name
+No keywords	❌ let, if
+Case-sensitive	name ≠ Name
+Use meaningful names	userAge*/
+//types of variables
+//number
+const Password = 12345678
+let n = 1234567
+n = 12345
+//string
+const na = 'mahesh'
+let nn = 'anusha'
+nn = "ANUSHA"
+console.log(nn)
+console.log(na)
+//boolean
+let isActive = true;
+console.log(isActive)
+const isNotActive = false
+console.log(isNotActive)
+//undefined
+let x
+console.log(x)
+//Null
+let y = null
+console.log(y)
+//reassigning value
+let u = 20
+u = 30
+console.log(u)
+const p = 33
+// constant declared variable cannot be reassigned p = 44
+console.log(p)
+//variable scope
+{
+    let q = 100
+    const h = "new"
+    console.log(q)
+    console.log(h)
+}
+//const and let variables are block scoped i.e cannot be used outside the block
+//console.log(q)
+//console.log(h)
+
+/*1.Create a variable to store your name 
+2.Create a variable to store your age 
+3.Create a variable to store whether you are a student (true/false)*/
+
+let myName = "Java Script"
+let myAge = 35
+let iAmStudent = true
+
+/*4.	Declare a variable without assigning value, then assign later 
+5.	Create a constant variable for PI value 
+6.	Store your city name and then change it */
+
+let m
+m= 99
+
+const pi = 3.14
+
+let cityName = "hyderabad"
+cityName = "kakinada"
+
+/*7.	Create 3 variables: firstName, lastName, combine them into fullName 
+8.	Store a number and increase it by 10 
+9.	Create a variable and assign null to it */
+
+let firstName = "Uma"
+let lastName = "Natte"
+//let fullName = firstName + lastName
+let fullName = firstName+" "+lastName
+
+console.log(fullName)
+
+let jj = 20
+
+jj= jj+10
+
+console.log(jj)
+
+let ab
+ab = null
+
+console.log(ab)
+
+/*Create variables:
+price = 100
+tax = 18
+Create:
+totalPrice = price + tax
+Print:*/
+
+let price = 100
+let tax = 18
+let totalPrice = price + tax
+console.log("Total price is " + totalPrice)
+console.log(`Total Price is ${totalPrice}`)
+
+/*Create:
+marks = 85
+Print:
+"You scored 85 marks"
+Then:
+Increase marks by 5
+Print updated message again*/
+
+let marks = 85
+console.log(`You scored ${marks} marks`)
+marks = marks+5
+console.log(`You scored ${marks} marks`)
+
+/*variables topic concludes here*/

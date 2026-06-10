@@ -1,0 +1,88 @@
+//Operators are symbols used to perform operations on values (variables).//
+//Arthimetic Operators
+let totalMarks
+let maths = 40
+let science = 70
+let english = 80
+
+totalMarks = maths+science+english
+console.log(`the total marks of the student1 = ${totalMarks}`)
+console.log(`the total marks of the student2 = ${totalMarks-maths}`)
+console.log(`the total marks of the student2 = ${totalMarks*2}`)
+console.log(`the total marks of the student2 = ${totalMarks/2}`)
+console.log(`the total marks of the student2 = ${totalMarks%6}`)
+console.log(`the total marks of the student2 = ${totalMarks**2}`)
+
+//Assignment Operators - Used to assign Values
+//=,+=,-=,*=
+let x= 10
+let y= 20
+let z= 5
+x+= 5
+console.log(x)
+y-= 1
+console.log(y)
+z*= 4
+console.log(z)
+
+//comparision Operators
+//==	equal (loose),===	equal (strict),!=	not equal,!==	strictly not equal,> <	greater / less
+let a = 5
+console.log(a=='5')
+console.log(a==='5')
+console.log(a!='6')
+console.log(a!=='6')
+console.log(a>=6)
+console.log(a<6)
+//Logical Operators ->Used with conditions
+//&& -> AND, ! -> Not, || -> OR
+
+let age = 30
+console.log(age>18 && age<40) //True
+console.log(age>35 || age<40) //If ANY ONE condition is true → result is true
+console.log(!(age>25)) //False
+
+//Increment Operator -> ++ increase by 1, --decrease by 1
+
+let h = 1
+h++
+console.log(h)
+h--
+console.log(h)
+
+//String Operator -> +
+
+let firstName = "Mahesh"
+let lastName = 'Uma'
+let fullName = firstName +" "+ lastName
+
+console.log(`my first is ${fullName}`)
+//typeof give the variable data type
+console.log(typeof(firstName))
+
+//Create two variables and add them, Find remainder when 15 is divided by 4,Multiply two numbers
+
+let o = 1
+let q = 2
+let p = o+q
+console.log(p)
+
+//Find remainder when 15 is divided by 4, Multiply two numbers
+
+let r = 15
+let f = 4
+console.log(`the remainder is ${r%f}`)
+console.log(`the final answer is ${r*f}`)
+
+//Use += to increase a number by 20,Check if two numbers are equal using ===,Compare if a number is greater than 50 
+console.log(r===15)
+r+= 20
+console.log(`the remainder is ${r}`)
+console.log(r>50)
+
+//Check if age is between 18 and 25 ,Check if number is less than 10 OR greater than 100,	Use ! to reverse a boolean value 
+
+let AGE = 22
+console.log(AGE>18 && AGE<25)
+console.log(AGE<10 || AGE>100)
+console.log(!(AGE===22))

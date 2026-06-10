@@ -1,0 +1,118 @@
+//let a =1
+// {a 
+// console.log(a);
+
+// let b = 5
+// console.log(a+b)
+
+// let c = 'Full name';
+// let d = 'mahesh';
+// console.log(c, '=', d);
+
+// let f = "5";
+// let g = 2;
+// let result = f+g;
+
+//console.log(result);
+
+// console.log(result+g);
+
+// console.log(Number(result));//
+
+
+
+
+
+
+
+
+
+//Variable Declaration
+/*let name = "JAVA Script";
+let Age = 10;
+let student = true;
+const C = 100;
+
+console.log("Name:",  name);
+console.log("Age =", Age);
+console.log("Is He A Student =", student);
+console.log("result is :", 'age+c')
+
+//Checking Data Types
+let city = "Delhi";
+let pin = "110001";
+let isOpen = false;
+let New = 20.19;
+
+console.log(typeof city);
+console.log(typeof pin);
+console.log(typeof isOpen);
+console.log(typeof New);
+
+//Arithmetic Operations
+
+let a = 10;
+let b = 3;
+
+console.log("Addition:", a + b);        // 13
+console.log("Subtraction:", a - b);     // 7
+console.log("Multiplication:", a * b);  // 30
+console.log("Division:", a / b);        // 3.33...
+console.log("Modulus:", a % b);         // 1
+console.log("Exponent:", a ** b);       // 1000
+
+//
+//String Concatenation
+
+let firstName = "Mahesh";
+let lastName = "Kumar";
+let fullName = firstName + " " + lastName;
+
+console.log("Full Name:", fullName);  // Mahesh Kumar
+
+
+let nam1e = "mahesh";*/
+
+
+let name = "Mahesh";      // string
+let age = 25;             // number
+let isStudent = true;     // boolean
+
+console.log(name);
+console.log(age);
+console.log(isStudent);
+console.log(typeof isStudent); 
+
+let name1 = 'Hello';
+let age1 = 30;
+let isStudent1 = true;
+
+console.log(typeof name1);
+console.log(typeof age1);
+console.log(typeof isStudent1)
+
+let a = 15;
+
+console.log("Addition:", age1 + a);
+console.log("Subtraction:", age1 - a);
+console.log("Multiplication:", age1 * a);
+console.log("Division:", age1 / a);
+console.log("Remainder:", age1 % a);
+
+
+let b = 12;
+//let c = Number(b);
+
+console.log("datetype:", typeof c)
+
+//let d = String(c);
+console.log("datetype is:", typeof d)
+
+if (b=String)
+{
+    console.log("true")
+}
+else
+{
+    console.log("false")
+}
